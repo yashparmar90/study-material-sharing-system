@@ -1,0 +1,11 @@
+[phases.setup]
+nixPkgs = ['maven', 'jdk11']
+
+[phases.build]
+cmds = ['mvn clean package -DskipTests']
+
+[phases.install]
+dependsOn = ['build']
+
+[start]
+cmd = 'java -jar target/*.war'
