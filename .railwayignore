@@ -1,0 +1,11 @@
+target/
+.git/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+nb-configuration.xml
+README.md
+DEPLOYMENT.md
+RAILWAY_DEPLOYMENT.md
+docker-compose.yml
